@@ -1,0 +1,7 @@
+# Project Dependencies for Customer Churn Classifier
+
+pandas
+scikit-learn
+numpy
+matplotlib
+imblearn
